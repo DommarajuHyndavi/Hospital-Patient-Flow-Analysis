@@ -6,6 +6,8 @@ This healthcare analytics project focuses on analyzing patient flow, treatment c
 
 The project transforms hospital data into an interactive, two-page dashboard designed to support healthcare performance monitoring and operational analysis.
 
+**Project Status:** Completed
+
 ## Business Objectives
 
 - Analyze patient demographics and distribution across medical conditions.
@@ -27,11 +29,20 @@ The project transforms hospital data into an interactive, two-page dashboard des
 
 | Attribute | Description |
 |---|---|
+| Dataset Name | Hospital Patient Records Dataset |
 | Data Source | Kaggle |
+| Dataset Publisher | blueblushed |
 | Total Records | 984 |
 | Total Columns | 10 |
 | Domain | Healthcare Analytics |
 | File Format | CSV |
+| Dataset Licence | Apache License 2.0 |
+
+**Original Dataset:** [Hospital Patient Records Dataset – Kaggle](https://www.kaggle.com/datasets/blueblushed/hospital-dataset-for-practice)
+
+**Dataset Attribution:** [Data Source](Data/DATA_SOURCE.md)
+
+**Dataset Licence:** [Apache License 2.0](Data/LICENSE.txt)
 
 ### Dataset Attributes
 
@@ -45,6 +56,18 @@ The project transforms hospital data into an interactive, two-page dashboard des
 - Readmission
 - Outcome
 - Satisfaction
+
+## Project Workflow
+
+1. Dataset acquisition from Kaggle
+2. Data loading into Power BI
+3. Data cleaning and transformation using Power Query
+4. Data quality validation
+5. KPI development using DAX
+6. Exploratory data analysis
+7. Interactive dashboard development
+8. Business insight generation and recommendations
+9. Technical documentation and GitHub publishing
 
 ## Data Preprocessing and Validation
 
@@ -67,7 +90,7 @@ Data preparation and quality validation were performed using Power Query in Powe
 | Missing Values | 0 |
 | Duplicate Patient IDs | 0 |
 | Data Type Errors | 0 |
-| Valid Values | 100% |
+| Valid Values (Power Query profiling) | 100% |
 
 ## Key Performance Indicators (KPIs)
 
@@ -76,9 +99,11 @@ Data preparation and quality validation were performed using Power Query in Powe
 | Total Patients | 984 |
 | Total Treatment Cost | $8.23M |
 | Average Treatment Cost | $8.37K |
-| Average Length of Stay | 37.66 |
+| Average Length of Stay | 37.66 days |
 | Readmission Rate | 26.83% |
 | Average Satisfaction Score | 3.60 |
+
+Currency and length-of-stay units are assumed for visualization purposes.
 
 ## Dashboard Overview
 
@@ -136,15 +161,40 @@ These recommendations are exploratory and require validation with real-world hos
 
 ## Dataset Assumptions and Limitations
 
-- The dataset was obtained from Kaggle, but the original source URL is no longer available.
-- The dataset's authenticity and redistribution permissions could not be independently verified.
-- USD ($) is assumed for visualization purposes only because the original currency is unspecified.
+- The dataset was obtained from Kaggle and is listed under the Apache License 2.0.
+- The authenticity and real-world representativeness of the dataset have not been independently verified.
+- USD ($) is assumed for visualization purposes because the original currency is unspecified.
 - Length of stay is assumed to be measured in days.
 - The dataset does not contain admission or discharge dates, limiting time-based analysis.
 - The readmission observation period is not specified.
 - Unusually uniform patient distributions and repeated treatment costs suggest that the dataset may be synthetic.
+- Treatment costs are used as financial indicators and should not be interpreted as verified hospital revenue.
+- The dataset does not provide sufficient information to establish causal relationships between treatment procedures, readmissions, and patient outcomes.
 - The findings should be interpreted as portfolio-level analytical insights rather than verified clinical conclusions.
-- The original dataset and Power BI file are not publicly distributed because dataset redistribution permissions are unconfirmed.
+
+## Repository Structure
+
+| Folder / File | Description |
+|---|---|
+| Data | Original dataset, source attribution and dataset licence |
+| Documentation | Detailed technical project documentation |
+| Power BI | Interactive Power BI dashboard file |
+| Screenshots | Dashboard preview images |
+| README.md | Project overview, methodology, insights and recommendations |
+
+## Project Resources
+
+- [Dataset and Licence](Data/)
+- [Technical Project Documentation](Documentation/)
+- [Power BI Dashboard File](Power%20BI/hospital%20dashboard.pbix)
+- [Dashboard Screenshots](Screenshots/)
+
+### How to Explore the Dashboard
+
+1. Download the Power BI (.pbix) file from the Power BI folder.
+2. Open the file using Microsoft Power BI Desktop.
+3. Explore the two dashboard pages using the interactive filters.
+4. If refreshing the data, update the CSV source path to the downloaded dataset.
 
 ## Skills Demonstrated
 
@@ -158,10 +208,15 @@ These recommendations are exploratory and require validation with real-world hos
 - Healthcare Analytics
 - Business Insight Generation
 - Data Visualization
+- Technical Documentation
 
 ## Conclusion
 
 This project demonstrates the application of Power BI, Power Query, and DAX to healthcare data analysis. It highlights the ability to validate data, develop interactive dashboards, monitor business KPIs, identify analytical patterns, and communicate findings while acknowledging dataset limitations.
+
+## Acknowledgement
+
+Credit goes to the original Kaggle dataset publisher, blueblushed. The dataset is listed under the Apache License 2.0 and is used for educational and portfolio purposes. Dataset attribution and licence information are available in the Data folder.
 
 ## Author
 
@@ -171,4 +226,3 @@ Aspiring Data Analyst
 
 - [LinkedIn](https://www.linkedin.com/in/hyndavidommaraju/)
 - [GitHub](https://github.com/DommarajuHyndavi)
-
